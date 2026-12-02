@@ -81,6 +81,7 @@ Made with ☕ and persistence
 | [0128-longest-consecutive-sequence](https://github.com/Kritiman-Singh/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0283-move-zeroes](https://github.com/Kritiman-Singh/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Kritiman-Singh/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [1202-smallest-string-with-swaps](https://github.com/Kritiman-Singh/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Kritiman-Singh/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Kritiman-Singh/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Kritiman-Singh/DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -96,6 +97,7 @@ Made with ☕ and persistence
 | [0001-two-sum](https://github.com/Kritiman-Singh/DSA/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/Kritiman-Singh/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0349-intersection-of-two-arrays](https://github.com/Kritiman-Singh/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [1202-smallest-string-with-swaps](https://github.com/Kritiman-Singh/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Kritiman-Singh/DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Kritiman-Singh/DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Kritiman-Singh/DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -127,6 +129,7 @@ Made with ☕ and persistence
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kritiman-Singh/DSA/tree/master/0020-valid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Kritiman-Singh/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Kritiman-Singh/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Kritiman-Singh/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kritiman-Singh/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -140,11 +143,13 @@ Made with ☕ and persistence
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kritiman-Singh/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Kritiman-Singh/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Kritiman-Singh/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [1202-smallest-string-with-swaps](https://github.com/Kritiman-Singh/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Kritiman-Singh/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Kritiman-Singh/DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Heap (Priority Queue)
@@ -185,6 +190,7 @@ Made with ☕ and persistence
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Kritiman-Singh/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [1202-smallest-string-with-swaps](https://github.com/Kritiman-Singh/DSA/tree/master/1202-smallest-string-with-swaps) |
 ## Stack
 |  |
 | ------- |
@@ -201,4 +207,8 @@ Made with ☕ and persistence
 |  |
 | ------- |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Kritiman-Singh/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kritiman-Singh/DSA/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
