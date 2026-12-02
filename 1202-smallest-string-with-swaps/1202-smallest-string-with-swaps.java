@@ -8,12 +8,10 @@ class Solution {
         int[] parent = new int[n];
         int[] rank = new int[n];
 
-        // Step 1: Initialize DSU
+        
         for (int i = 0; i < n; i++) {
             parent[i] = i;
         }
-
-        // Step 2: Connect indices
         for (List<Integer> pair : pairs) {
             int u = pair.get(0);
             int v = pair.get(1);
@@ -36,7 +34,6 @@ class Solution {
             Collections.sort(chars, Collections.reverseOrder());
         }
 
-        // Step 5: Build smallest string
         StringBuilder result = new StringBuilder();
 
         Map<Integer, Integer> indexMap = new HashMap<>();
